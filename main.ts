@@ -32,4 +32,4 @@ if (picture.length > MAX_BYTES) {
 
 mkdirSync(out, { recursive: true });
 writeFileSync(join(out, 'entry.png'), picture);
-console.log(`entry.png written to ${out} (${picture.length} bytes)`);
+console.log(`entry.png written to ${out} (${picture.length} bytes), within 1 MiB cap`);
